@@ -7,7 +7,7 @@
 _✨ 免 Key 联网搜索 · 必应双出口 + Exa / Firecrawl / Parallel ✨_
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![GitHub](https://img.shields.io/badge/作者-ERX399-blue)](https://github.com/ERX399)
 
 </div>
@@ -279,4 +279,4 @@ python -m unittest discover -s tests -v
 
 ## 许可证
 
-[MIT](LICENSE)
+[MITNC-1.0（MIT + NO CLAUDE）](LICENSE)
